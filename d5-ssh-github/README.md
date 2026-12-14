@@ -44,7 +44,9 @@ ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIEUGCpAa3ynselUWyxXFwU8tOsDybjX8yD20hFXX7w0r
 You have successfully added the key 'dz3-win-2026'.
 ```
 
-![SSH key added](https://github.com/NetologyTestH/programming-engineering-1/raw/main/d5-ssh-github/keis3_ssh_t.png)
+Скриншот добавленного ключа в настройках аккаунта:
+
+![SSH key added](https://github.com/NetologyTestH/programming-engineering-1/raw/main/d5-ssh-github/keis2_ssh_key_added.png)
 
 ---
 
@@ -76,7 +78,10 @@ $ git commit -m "ДЗ 3: настройка SSH-доступа к GitHub"
 Отправка изменений (push) — проходит **без ввода пароля** (используется SSH-ключ):
 ```
 $ git push origin main
+To github.com:NetologyTestH/programming-engineering-1.git
+   7e03290..0da2614  main -> main
 ```
+Push выполнен по SSH без запроса пароля (операция использует сгенерированный SSH-ключ).
 
 ---
 
